@@ -1,0 +1,62 @@
+PIXELGIG LIVE   /   TEST BUILD 06
+An unofficial pixel concert for omalauncher on Android
+
+INSTALL
+Use omalauncher with Owl 23 or newer. Copy Pixelgig-Live.owl to
+~/.config/omalauncher/widgets/ on your phone. The launcher loads it
+automatically. Look for the face on page -3 or the next free page on the left.
+If you already use the personal edition, you do not need this second face.
+
+PLAY
+Start an Angine de Poitrine album recording in your Android music app.
+Grant the launcher notification access if prompted. Pixelgig follows the
+active Android media session. The track list shows supported recordings.
+Select songs in your player. No songs or Linux player are bundled.
+
+CONTROLS
+Tap a sleeve to filter the list. Tap it again to see all 13 titles.
+The active record spins as the music plays.
+Open 13 TRACKS to choose English, Swedish, French, Spanish or Japanese.
+Tap CONCERT MODE to hide controls. Tap the stage to return.
+Tap the musicians to set a tempo. Hold the stage to clear it.
+Tap the triangle for a salute. Hold it while playing for an eight-beat
+rhythm challenge. Tap the stage once per beat as each circle lights up.
+Keep the page active through each complete recording to collect stars.
+Collect all 13 to see the visual encore. Tap the full star counter
+during playback to see it again. Credits follow the encore.
+
+DIRECTOR
+Under 13 TRACKS, tap Camera to choose Auto, Stage, Strings, Drums,
+Crowd, Pedals or Side. Select Auto to restore the timed close-ups. The camera, VHS and Alien Mode choices are saved. Tap the triangle three times quickly to toggle
+Alien Mode. After unlocking it, you can also toggle it in Camera.
+
+Collect six badges by saluting, unlocking Alien Mode, seeing a crowd
+surfer, watching a portal in Alien Mode, hitting all eight beats or
+unlocking the encore. Use normal power mode for the full effects.
+The music stays unchanged. Camera cuts and gestures use estimated
+musical cues, and the audience changes between performances.
+
+LIVE DETAILS
+Tap a musician in the normal stage view for a small acknowledgment.
+Repeated taps can also set the tempo. Concert Mode still exits with a tap.
+Across 13 recordings, 325 estimated musical cues guide the duo's nods,
+stick lifts and shared accents. In Auto, 42 additional close-ups follow
+the estimated balance of strings and drums. The lights dim in deep pauses
+and the crowd responds to the bass. Audio playback is unchanged.
+
+PICTURE
+VHS / CRT in Camera adds scanlines, picture noise and a split-color
+time display. It starts off. Side uses a stylized pixel perspective.
+Auto includes a tracking shot, a side view and a pedal close-up timed
+to an estimated loop change in each matching recording.
+
+TIMING
+The detailed score needs a matching title, artist, duration and playback
+position. Live edits, remasters and missing metadata can fall back to
+simpler animation. The neck changes and loops are visual estimates from
+the mixes. They do not record, alter or duplicate your audio.
+The 13th score follows Gabriel Champagne's C64 version of Fabienk.
+The list covers both albums and this cover. Availability varies by player.
+
+REMOVE
+Move Pixelgig-Live.owl out of the widgets directory to remove the page.
