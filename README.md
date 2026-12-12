@@ -6,9 +6,13 @@ I built Pixelgig on my phone with Codex for fellow **Angine de Poitrine** fans. 
 
 ![Pixelgig Live: the duo on stage, a drum close-up and the full Fabienk player](media/stage.png)
 
+**[Watch Pixelgig Live Cut (44 seconds, MP4)](https://github.com/SwedishGold/pixelgig/raw/main/media/Pixelgig-Live-Cut.mp4)**
+
+See the language switch, camera controls and Concert Mode on Android. The screen recording features excerpts from *Fabienk*, *Mata Zyklek* and *Sherpa* by Angine de Poitrine.
+
 **[Watch the 16-second trailer](media/trailer.mp4) · [Vertical video](media/vertical.mp4) · [Download Beta 6](https://github.com/SwedishGold/pixelgig/releases/download/v0.6.0-beta.6/Pixelgig-Live.owl) · [Svenska](README.sv.md)**
 
-The clips use an original chiptune soundtrack. Pixelgig plays along with **your** music. No band recordings are included.
+The 16-second trailer and vertical video use an original chiptune soundtrack. The Owl file contains no music. Pixelgig plays along with **your** music.
 
 ## Your first gig
 

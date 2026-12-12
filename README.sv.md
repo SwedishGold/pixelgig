@@ -6,6 +6,10 @@ Jag heter **Andreas Hillborgh** och bygger prototyper med hjälp av AI. Jag skap
 
 ![Duon, trummisen i närbild och spelaren i Pixelgig](media/stage.png)
 
+**[Se Pixelgig Live Cut (44 sekunder, MP4)](https://github.com/SwedishGold/pixelgig/raw/main/media/Pixelgig-Live-Cut.mp4)**
+
+Se hur du byter språk, väljer kamera och öppnar konsertläget på Android. I skärminspelningen hörs delar av *Fabienk*, *Mata Zyklek* och *Sherpa* av Angine de Poitrine.
+
 [Se trailern](media/trailer.mp4) · [Stående klipp](media/vertical.mp4) · [Hämta Beta 6](https://github.com/SwedishGold/pixelgig/releases/download/v0.6.0-beta.6/Pixelgig-Live.owl)
 
 ## Första spelningen
@@ -61,6 +65,6 @@ Sidan läser medieinformation och strömsparläge, letar efter Spotify i applist
 
 [Officiell webbplats och turné](https://anginedepoitrine.com/en) · [Bandcamp](https://anginedepoitrine.bandcamp.com/music) · [YouTube](https://www.youtube.com/@AnginePoitrine)
 
-Pixelgig är en inofficiell hyllning utan koppling till artisterna. Inga av bandets inspelningar ingår. Klippen har egen chiptunemusik.
+Pixelgig är en inofficiell hyllning utan koppling till artisterna. Owl-filen innehåller ingen musik. Den korta trailern och det stående klippet har egen chiptunemusik.
 
 **Andreas Hillborgh** · [X](https://x.com/swedish_gold) · [LinkedIn](https://www.linkedin.com/in/andreas-hillborgh-51581371/) · [Portfolio](https://swedishgold.github.io/portfolio/)
