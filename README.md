@@ -12,10 +12,44 @@ The clips use an original chiptune soundtrack. Pixelgig plays along with **your*
 
 ## Your first gig
 
-1. You need [omalauncher](https://github.com/SimonSchubert/omalauncher) on Android with Owl 23 or newer. Pixelgig is a home screen page, not a standalone APK.
-2. Save `Pixelgig-Live.owl` in `~/.config/omalauncher/widgets/` **inside the launcher's Linux environment**. Back up any previous copy first. Look for page `-3` or the next free page on the left.
-3. Start the album version of **Fabienk** in your usual Android music player. The launcher may ask for notification access to read the active media session. Only grant it if you trust the launcher.
-4. Open **13 TRACKS → Camera → Auto**, then tap **Concert Mode**. Tap the stage to bring the controls back. To uninstall, move the Owl file out of the widgets folder.
+**Play music in your own Spotify or YouTube Music app.** Pixelgig follows Android’s active media session. You don’t sign in to Pixelgig or give it an API key.
+
+### Install on Android
+
+1. Install [omalauncher from Google Play](https://play.google.com/store/apps/details?id=dev.omalauncher) and complete its Linux setup. Use a version with Owl 23 or newer. Pixelgig is a home screen page, not an APK.
+2. On your phone, [download Pixelgig-Live.owl](https://github.com/SwedishGold/pixelgig/releases/download/v0.6.0-beta.6/Pixelgig-Live.owl). **That’s the only file you need.** Skip the source ZIP and videos.
+3. In omalauncher, open the app drawer → **Linux → Terminal**. Run this command, then select `Pixelgig-Live.owl` in Android’s Downloads folder:
+
+   ```sh
+   omalauncher pick
+   ```
+
+4. The picker copies the file into Linux. In the same terminal, run:
+
+   ```sh
+   mkdir -p ~/.config/omalauncher/widgets && cp -i ~/Downloads/Pixelgig-Live.owl ~/.config/omalauncher/widgets/
+   ```
+
+   If asked to overwrite an existing version, answer `n` unless you’ve backed it up and want to replace it. If the file isn’t found, check the exact name with `ls ~/Downloads` — a second download may have a suffix.
+5. Return to omalauncher’s first home page. **Swipe right** to visit the pages on the left. Look for Pixelgig on page `-3` or the next free page. To uninstall, move the Owl file out of the widgets folder.
+
+### Start the show
+
+Allow **notification access** for omalauncher if you trust it. If there’s no prompt, search Android Settings for *Notification access* and select omalauncher. This is different from allowing an app to send notifications.
+
+Play the **album version of Fabienk by Angine de Poitrine** on your phone. Return to Pixelgig while the music keeps playing. Check that the song title appears and the playback time advances. Choose **13 TRACKS → Camera → Auto**, then **Concert Mode**. Tap the stage to return.
+
+| Player | What to expect |
+| --- | --- |
+| Spotify | Start the album track in Spotify. Choose **This phone** rather than a remote Spotify Connect device for the first test. |
+| YouTube Music | Choose **Song** rather than **Video** when available. Playback must continue when you leave the app; this may require Premium. Open YouTube Music yourself — the Spotify shortcut only opens Spotify. |
+| Other Android players | May work if they share the artist, title, duration and playback position through Android’s media session. |
+
+These are compatibility guidelines, not a guarantee for every player or phone. **No title?** Pause other players, check notification access and resume the song. **Title but no timed cuts?** Try the album recording: a video intro or live edit can put the duration outside the two-second tolerance.
+
+### Platform credit
+
+Thank you, [Simon Schubert (@simonschubert)](https://x.com/simonschubert), for creating [omalauncher](https://github.com/SimonSchubert/omalauncher). Your platform made it possible for me to turn a page on my phone into a concert venue.
 
 <a href="media/vertical.mp4"><img align="right" width="205" src="media/crowd.png" alt="The duo and the front row under the stage lights — open the vertical clip"></a>
 
