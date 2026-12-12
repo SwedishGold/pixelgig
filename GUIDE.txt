@@ -1,17 +1,30 @@
 PIXELGIG LIVE   /   TEST BUILD 06
 An unofficial pixel concert for omalauncher on Android
 
-INSTALL
-Use omalauncher with Owl 23 or newer. Copy Pixelgig-Live.owl to
-~/.config/omalauncher/widgets/ on your phone. The launcher loads it
-automatically. Look for the face on page -3 or the next free page on the left.
-If you already use the personal edition, you do not need this second face.
+INSTALL ON ANDROID
+1. Install omalauncher (Owl 23+) and finish Linux setup:
+   https://play.google.com/store/apps/details?id=dev.omalauncher
+2. Download just this file on your phone:
+   https://github.com/SwedishGold/pixelgig/releases/download/v0.6.0-beta.6/Pixelgig-Live.owl
+3. In omalauncher open the app drawer > Linux > Terminal. Run:
+   omalauncher pick
+   Select Pixelgig-Live.owl from Android Downloads. Then run:
+   mkdir -p ~/.config/omalauncher/widgets && cp -i ~/Downloads/Pixelgig-Live.owl ~/.config/omalauncher/widgets/
+   Back up any existing copy before agreeing to replace it.
+4. From the first home page swipe right to find page -3 or the next
+   free page on the left. If you have the personal edition, skip this install.
 
 PLAY
-Start an Angine de Poitrine album recording in your Android music app.
-Grant the launcher notification access if prompted. Pixelgig follows the
-active Android media session. The track list shows supported recordings.
-Select songs in your player. No songs or Linux player are bundled.
+Allow notification access only if you trust omalauncher. Play the album
+version of Fabienk in Spotify on this phone or in YouTube Music (Song,
+not Video). You need background playback, which may require Premium.
+Return to Pixelgig. Check the title and advancing time. Choose Camera > Auto.
+Other players may work if they share Android media session data.
+No recordings are bundled. No Pixelgig account or API key is needed.
+
+PLATFORM CREDIT
+Thanks to Simon Schubert for creating omalauncher and making this possible.
+https://x.com/simonschubert | https://github.com/SimonSchubert/omalauncher
 
 CONTROLS
 Tap a sleeve to filter the list. Tap it again to see all 13 titles.

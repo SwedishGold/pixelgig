@@ -10,10 +10,46 @@ Jag heter **Andreas Hillborgh** och bygger prototyper med hjälp av AI. Jag skap
 
 ## Första spelningen
 
-1. Du behöver [omalauncher](https://github.com/SimonSchubert/omalauncher) med Owl 23 eller senare på Android. Det här är en sida i startskärmen, inte en separat APK.
-2. Lägg `Pixelgig-Live.owl` i `~/.config/omalauncher/widgets/` i launcherns Linuxmiljö. Säkerhetskopiera en eventuell tidigare version. Leta efter sidan `-3` eller nästa lediga sida till vänster. Flytta ut filen ur mappen om du vill ta bort sidan.
-3. Spela albumversionen av **Fabienk** i din musikapp. Launchern kan behöva aviseringsåtkomst för att läsa uppspelningsinformationen. Behörigheten är bredare än så, så ge den bara om du litar på launchern.
-4. Under **13 TRACKS** kan du välja svenska och ställa kameran på **Auto**. Tryck på **Concert Mode** för helskärm och på scenen för att gå tillbaka. Håll in triangeln under uppspelning för en rytmutmaning eller prova tre snabba tryck. [Alla kontroller på engelska](GUIDE.txt)
+**Spela musiken i din egen Spotify- eller YouTube Music-app.** Pixelgig följer Androids aktiva mediesession. Du behöver varken logga in i Pixelgig eller ange någon API-nyckel.
+
+### Installera på Android
+
+1. Installera [omalauncher från Google Play](https://play.google.com/store/apps/details?id=dev.omalauncher) och slutför Linux-installationen i appen. Du behöver Owl 23 eller senare. Pixelgig är en sida på hemskärmen, inte en separat APK.
+2. [Hämta Pixelgig-Live.owl](https://github.com/SwedishGold/pixelgig/releases/download/v0.6.0-beta.6/Pixelgig-Live.owl) på telefonen. **Det är den enda fil du behöver.** Hoppa över zip-filen och videoklippen.
+3. Öppna applådan i omalauncher och välj **Linux → Terminal**. Kör kommandot nedan och välj sedan `Pixelgig-Live.owl` i Androids mapp **Hämtade filer**:
+
+   ```sh
+   omalauncher pick
+   ```
+
+4. Filen kopieras nu till Linux. Kör följande i samma terminal:
+
+   ```sh
+   mkdir -p ~/.config/omalauncher/widgets && cp -i ~/Downloads/Pixelgig-Live.owl ~/.config/omalauncher/widgets/
+   ```
+
+   Om du får frågan om du vill skriva över en äldre version, svara `n` om du inte har säkerhetskopierat den och vill ersätta den. Hittas inte filen? Kontrollera namnet med `ls ~/Downloads`. En extra nedladdning kan ha fått ett tillägg i namnet.
+5. Gå tillbaka till första hemskärmen i omalauncher. **Svep med fingret åt höger** för att se sidorna till vänster. Leta efter Pixelgig på sidan `-3` eller nästa lediga sida. För att avinstallera flyttar du ut Owl-filen ur mappen `widgets`.
+
+### Starta konserten
+
+Ge omalauncher **aviseringsåtkomst** om du litar på appen. Om frågan inte dyker upp, sök efter *aviseringsåtkomst* i Androids inställningar och välj omalauncher. Det är inte samma sak som att tillåta appen att skicka aviseringar.
+
+Spela **albumversionen av Fabienk med Angine de Poitrine** på telefonen. Gå tillbaka till Pixelgig medan musiken spelar. Kontrollera att låttiteln syns och att tiden går framåt. Under **13 TRACKS** kan du välja svenska och ställa kameran på **Auto**. Tryck på **Concert Mode** för helskärm och på scenen för att gå tillbaka.
+
+| Musikspelare | Så får du bäst resultat |
+| --- | --- |
+| Spotify | Starta albumspåret i Spotify. Välj den här telefonen vid första testet, inte en annan enhet via Spotify Connect. |
+| YouTube Music | Välj **Låt** i stället för **Video** när valet finns. Musiken måste fortsätta när du lämnar appen, vilket kan kräva Premium. Öppna YouTube Music själv – Spotify-genvägen öppnar bara Spotify. |
+| Andra Androidspelare | Kan fungera om de delar artist, titel, längd och uppspelningsposition via Androids mediesession. |
+
+Det här är vägledning, inte en garanti för alla appar och telefoner. **Ingen titel?** Pausa andra spelare, kontrollera aviseringsåtkomsten och starta låten igen. **Titel men inga tajmade kamerabyten?** Prova albumversionen. Ett videointro eller en liveversion kan göra att längden avviker med mer än två sekunder.
+
+Håll in triangeln under uppspelning för en rytmutmaning eller prova tre snabba tryck. [Alla kontroller på engelska](GUIDE.txt)
+
+### Tack till Simon Schubert
+
+Tack [Simon Schubert (@simonschubert)](https://x.com/simonschubert) för att du skapade [omalauncher](https://github.com/SimonSchubert/omalauncher). Din plattform gjorde det möjligt för mig att förvandla en sida på telefonen till en konsertscen.
 
 ## Så följer scenen musiken
 
